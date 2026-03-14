@@ -8,5 +8,6 @@ dependencies = [
     "ipykernel>=7.2.0",
     "matplotlib>=3.10.8",
     "matplotlib-inline>=0.2.1",
+    "scipy>=1.17.1",
     "yearfrac>=0.4.8",
 ]
